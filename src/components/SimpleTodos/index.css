@@ -1,0 +1,11 @@
+/* Write your CSS here */
+.heading {
+  color: #ff8542;
+  font-family: 'Roboto';
+}
+.container{
+  background-color:#ffc2a0 ;
+}
+.card-container{
+  background-color: white;
+}
